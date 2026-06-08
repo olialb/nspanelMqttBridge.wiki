@@ -1,5 +1,3 @@
-<img src="images/Lovelacelogo.png" width="200">
-
 
 # NSPanel MQTT bridge to [openHAB](https://www.openhab.org/) - Wiki
 This project implements a bridge between a NSPanel with lovelace ui installed and [openHAB](https://www.openhab.org/) REST API
