@@ -8,7 +8,7 @@ The file has different sections. Most of the configuration you can keep untouche
 * Host name or IP address and user name and password of your mqtt broker in section [[global]](#section-global)
 * OpenHAB host name or ip address and api (if needed for your openHAB instance) in section [[oh]](#section-oh)
 * The list of your NSPanels in section [[panels]](#section-panels)
-* Select a language json file in section [localize](#section-localize)
+* Select a language json file in section [[localize]](#section-localize)
 
 All the other configuration settings you can keep untouched.
 
@@ -45,7 +45,7 @@ Section to configure the connection to openHAB
 * "timeout=" Timeout for REST API calls. You can keep it untouched
 
 ## Section **[panels]**
-This is the key section to configure the NSPanels at your home. Each line represent one panel. With the key before the '=' you configure the name of your panel in the [nspanelMqttBridge](https://github.com/olialb/nspanel-mqtt-bridge) and the string after the '=' represents the topic in of the panel which you configured in [tasmota](https://tasmota.github.io/docs/). In the examlpe configuration the panal is located in the room *Flur* and called like this room in the bridge. To this names you assign the each root MQTT topic of the panels:
+This is the key section to configure the NSPanels at your home. Each line represent one panel. With the key before the '=' you configure the name of your panel in the [nspanelMqttBridge](https://github.com/olialb/nspanelMqttBridge) and the string after the '=' represents the topic in of the panel which you configured in [tasmota](https://tasmota.github.io/docs/). In the examlpe configuration the panal is located in the room *Flur* and called like this room in the bridge. To this names you assign the each root MQTT topic of the panels:
 
 * Format: *PanelName=RootTopic*
 * Example: *Flur=tasmota/NsPanel01*
@@ -57,16 +57,16 @@ By default the files are dynamically reloaded from this directory when they chan
 * *cards=* Path to card yaml files. Default is a directory in the openHAB config folder /etc/openhab/nspanel_cards
 * *observer=enabled*
 
-All .yaml files in this location will be parsed and should contain card defintions. More details how to defines cards you can find in the section [Card configuration](#card-configuration). Subdirectories in this folder are ignored.
+All .yaml files in this location will be parsed and should contain card defintions. More details how to defines cards you can find in the section [Card configuration](YamlOverview). Subdirectories in this folder are ignored.
 
 ## Section **[localize]**
-You can translate the content in the panel to different languages. This is done with the json file which is defined in the *localize* section. There are three language files predefined. More details in section [Translation](#translation)
+You can translate the content in the panel to different languages. This is done with the json file which is defined in the *localize* section. There are three language files predefined. More details in section [Translation](translation)
 
 * *lang=* lang/english.json
 * *lang=* lang/english_US.json
 * *lang=* lang/german.json
 
 ## Section **[skin]**
-You can change some default colors and icons with the json file. More details in section [Skin](#skin)
+You can change some default colors and icons with the json file. More details in section [Skin](skin)
 
 * *skinFile=* skin/default_skin.json

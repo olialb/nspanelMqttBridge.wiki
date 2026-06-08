@@ -24,7 +24,7 @@
 - [INI File](INIFIle)
 
 **Yaml configuration**
-- [Overview](YamlOveview)
+- [Overview](YamlOverview)
   - [CardEntities, CardGrid, CardGrid2, CardGrid3](YamlCardGridEntities)
   - [CardAlarm](YamlCardAlarm)
   - [CardChart](YamlCardChart)
