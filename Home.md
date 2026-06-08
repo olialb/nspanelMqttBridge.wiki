@@ -1,3 +1,32 @@
-Welcome to the nspanelMqttBridge wiki!
+<img src="images/Lovelacelogo.png" width="200">
 
-This is work in progress!
+
+# NSPanel MQTT bridge to [openHAB](https://www.openhab.org/) - Wiki
+This project implements a bridge between a NSPanel with lovelace ui installed and [openHAB](https://www.openhab.org/) REST API
+
+![image](images/network-architecture.png)
+
+You can define differnd cards to show and change the state of openHAB items. The configuration is done on yaml files similar to the [openHAB](https://www.openhab.org/) UI.
+
+## Examples
+
+![image](images/ExampleScreensaverMini.jpg)
+![image](images/ExampleCardQRWIfiMini.jpg)
+![image](images/ExampleCardPowerMini.jpg)
+![image](images/ExampleCardCardMini.jpg)
+![image](images/ExampleCardMediaMini.jpg)
+![image](images/ExampleCardThermoMini.jpg)
+![image](images/ExampleGridCard2Mini.jpg)
+![image](images/ExampleScreensaver2Mini.jpg)
+![image](images/ExampleCardAlarmMini.jpg)
+
+**Highlight features:**
+
+* Full control of [openHAB](https://www.openhab.org/) Items over the [nspanel-lovelace-ui](https://github.com/jobr99/nspanel-lovelace-ui) in your NsPanel flashed with tasmota.
+* Dynamic configuration of [nspanel-lovelace-ui](https://github.com/jobr99/nspanel-lovelace-ui) pages over yaml files.
+* Support of multiple panels in different rooms with individual start pages and screensavers.
+* Control the content of your panel with [openHAB](https://www.openhab.org/) rules (switch between cards, show warnings, lock the panel in your absense, set screen and screensaver brightness,...)
+
+**Bonus features:**
+* Translation of the UI elements in your prefered language with the translate.json file (see section [Translation](translation)).
+* Control of the overall look and feel with skin.json file (see section [Skin](skin)). For example: Used standard icons, weather to icon mapping etc.
