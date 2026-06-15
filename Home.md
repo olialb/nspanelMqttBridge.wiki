@@ -18,7 +18,7 @@ You can define differnd cards to show and change the state of openHAB items. The
 ![image](images/ExampleScreensaver2Mini.jpg)
 ![image](images/ExampleCardAlarmMini.jpg)
 ![image](images/ExampleLightPopup2wheelMini.png)
-![image](images/ExampleLightPopUp3Mini.jpg)
+![image](images/ExampleLightPopUp3mini.jpg)
 ![image](images/ExampleScreensaver3Mini.png)
 ![image](images/ExamplePopupShutter2Mini.png)
 
