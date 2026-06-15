@@ -3,7 +3,7 @@ The *input_sel* type shows the state of an openHAB item with different states. Y
 
 | Slot attribute | default value | optional / Mandetory | Description |
 |--- |--- |--- |---
-|  | options list from referenced openHAB item|O| Defines the option list shown in the input selection popup |
+| options  |  option list from referenced openHAB item (if available) |O| Defines the option list shown in the input selection popup |
 
 
 

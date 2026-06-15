@@ -12,7 +12,7 @@ The current brightness of the display when the screensaver is active is exposed 
 The current timeout in seconds until the screensaver is activated is published in `{rootTopic}/{panelName}/timeout`. 0=no timeout. A new timeout value can be set over the command topic `{rootTopic}/{panelName}/timeout/set` or over `{rootTopic}/timeout/set` to change the value in all connected panels.
 
 ## card (string)
-The current active card in the panel is published in format *groupName/cardName* over `{rootTopic}/{panelName}/card`. A new card value can be set over the command topic `{rootTopic}/{panelName}/card/set` or over `{rootTopic}/card/set` to change to the same card in all connected panels.. You can set the groupname and card name with the format *groupName/cardName* or just the card in current group with *cardName*
+The current active card in the panel is published in format *groupName/cardName* over `{rootTopic}/{panelName}/card`. A new card value can be set over the command topic `{rootTopic}/{panelName}/card/set` or over `{rootTopic}/card/set` to change to the same card in all connected panels. See [Navigation links](YamlSlots#navigation-links)
 
 ## status_left (switch)
 Status of the left status slot in the screensaver (*ON/OFF*): `{rootTopic}/{panelName}/status_left`. The status can be set over `{rootTopic}/{panelName}/status_left/set` *ON* and *OFF* or over `{rootTopic}/status_left/set` to change the value in all connected panels.

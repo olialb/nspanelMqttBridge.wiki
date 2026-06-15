@@ -6,6 +6,7 @@ The *shutter* type shows the state of an openHAB Rollershutter item. By default 
 | shutterControls |*enable\|enable\|enable* |O| defines if the controls "UP\|STOP\|\DOWN" are enabled or disabled for the Rollershutter |
 | tiltItem |disabled | O | Optional tilt Dimmer item for Blinds with tilt function |
 | tiltControls |*enable\|enable\|enable* | O | defines if the controls "UP\|STOP\|\DOWN" are enabled or disabled for the tilt function of the shutter |
+| invert | False | O | inverts the shutter position. Default: 100% is a full opened shutter. |
 
 Example:
 ```yaml
@@ -32,4 +33,14 @@ There is a popup card opening when you click on the item. You can also control w
 Same without tilt item:
 
 ![image](images/ExampleShutterPopup.jpg)
+
+In the HMI variant of the [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui) fork you can activate alternative popups by setting the attribute *popupType* to 2. The popup 2 has a nice rollershutter animation. The tilt function is limited to 3 buttons with open, half open and closed function.
+
+Example for popupShutter2 without tilt function:
+
+![image](images/ExamplePopupShutter2Simple.png)
+
+Example with the tilt buttons:
+
+![image](images/ExamplePopupShutter2.png)
 

@@ -83,17 +83,24 @@ Reserved *card* names:
 | *\_default_status\_* | *\_default_status\_* is the default [statusCard](YamlStatusCard)
 
 
-## Different *type*s of a card
-The *type* attribute is the link to the page types in [nspanel-lovelace-ui](https://github.com/joBr99/nspanel-lovelace-ui/blob/main/HMI/README.md) but there are also specific types defined for this bridge. Here is a list of the supported types:
+## Different *type*s of cards
+The *type* attribute is the link to the page types in [nspanel-lovelace-ui](https://github.com/joBr99/nspanel-lovelace-ui/blob/main/HMI/README.md) but there are also specific types defined for this bridge.
+
+### List of the supported card types without left/right navigation icons:
 
 | Card type | max. number of slots in EU NSPanel | max. number of slots in US NSPanel |Description | Example |
 | ---       | ---             |---          |--- |---|
 | screensaver | 6             | 6             | Screen saver card with weather content. Details in section [Card type *screensaver*](YamlScreensaver) | ![image](images/ExampleScreensaverMini.jpg)|
 | screensaver2 | 14             | 14             | Screen saver card with extended weather content and 5 additional item status. Details in section [Card type *screensaver2*](YamlScreensaver2) | ![image](images/ExampleScreensaver2Mini.jpg)|
+| popupNotify |3 | 3| Can be used to show notifications. See [Notifications](Notifications) | ![image](images/ExampleNotifyPlant.jpg)|
+
+### List of the supported card types with left/right navigation icons:
+
+| Card type | max. number of slots in EU NSPanel | max. number of slots in US NSPanel |Description | Example |
+| ---       | ---             |---          |--- |---|
 | cardEntities | 4            | 6              | Card with the slots shown as a list. Details in section [Card type *cardEntities*](YamlCardGridEntities)| ![image](images/ExampleEntitiesCardMini.jpg) ![image](images/ExampleEntitiesCardUSPort.jpg) |
 | cardGrid | 6             | 6             | Card with 6 slots as a 2x3 icon grid. Details in section [Card type *cardGrid*](YamlCardGridEntities) | ![image](images/ExampleGridCardMini.jpg)
 | cardGrid2 | 8             | 8             | Card with 8 slots as a 2x4 icon grid. Details in section [Card type *cardGrid2*](YamlCardGridEntities) | ![image](images/ExampleGridCard2Mini.jpg)
-| cardGrid3 | 4             | 4             | Card with 4 slots as a 2x2 icon grid. Details in section [Card type *cardGrid3*](YamlCardGridEntities). | ![image](images/ExampleGridCard3Mini.jpg)
 | cardQR | 1             | 1             | Card to show QR code for a weblink . Details in section [Card type cardQR](Yamlcardqr) | ![image](images/ExampleCardQRMini.jpg)
 | cardQRWifi | 2            | 2              | Card to show QR code Wifi access . Details in section [Card type cardQRWifi](Yamlcardqrwifi) | ![image](images/ExampleCardQRWIfiMini.jpg)
 | cardAlarm | 5            | 5              | Card to show a Keypad to activate/deactivate alarm states. Details in section [Card type cardAlarm](#card-type-cardalarm) | ![image](images/ExampleCardAlarm.jpg)
@@ -101,4 +108,29 @@ The *type* attribute is the link to the page types in [nspanel-lovelace-ui](http
 | cardPower | 8             | 8             | Card show the power flow in your house. Details in section [Card type cardPower](Yamlcardpower) | ![image](images/ExampleCardPowerMini.jpg)
 | cardMedia | 7             | 7             | Card to control a musix/video player at home. Details in section [Card type cardMedia](YamlcardMedia) | ![image](images/ExampleCardMediaMini.jpg)
 | cardChart | 1             | 1             | Card to show a chart based on the persistance data of an item. Details in section [Card type cardChard](Yamlcardchart) | ![image](images/ExampleCardCardMini.jpg)
+
+### Additional card attributes for card types with left/right navigation icons:
+You can change the standard left/right navigation icons, the color and the navigation links for the icons with the following optional card attributes:
+
+
+| card attribute | default value | optional / Mandetory | Description |
+|--- |--- |--- |---
+| navIconLeft | arrow-left-bold-circle-outline |O| Left navigation icon |
+| navIconRight | arrow-right-bold-circle-outline |O| Right navigation icon |
+| navIconColorLeft | white |O| Left navigation icon color |
+| navIconColorRight | white |O| Right navigation icon color |
+| navToLeft | next card in current group |O| Left navigation icon color |
+| navToRight | previous card in current group |O| Right navigation icon color |
+
+## Additional supported card types without navigation in HMI from [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui)
+
+| Card type | max. number of slots in EU NSPanel | max. number of slots in US NSPanel |Description | Example |
+| ---       | ---             |---          |--- |---|
+| screensaver3 | 4             | 4             | Screen saver with bigger time and icons but with only 3 weatherforcasts. Details in section [Card type *screensaver3*](YamlScreensaver3) | ![image](images/ExampleScreensaver3Mini.png)|
+
+## Additional supported card types with navigation in HMI from [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui)
+
+| Card type | max. number of slots in EU NSPanel | max. number of slots in US NSPanel |Description | Example |
+| ---       | ---             |---          |--- |---|
+| cardGrid3 | 4             | 4             | Card with 4 slots as a 2x2 icon grid. Details in section [Card type *cardGrid3*](YamlCardGridEntities). | ![image](images/ExampleGridCard3Mini.jpg)
 

@@ -5,7 +5,7 @@
 
 # [nspanelMQTTBridge](Home)
 ## Release:
-[V0.10](https://github.com/olialb/nspanelMqttBridge/releases) /
+[V0.11](https://github.com/olialb/nspanelMqttBridge/releases) /
 [code](https://github.com/olialb/nspanelMqttBridge)
 ---
 
@@ -34,6 +34,7 @@
   - [CardQRWifi](YamlCardQRWifi)
   - [screensaver](YamlScreensaver)
   - [screensaver2](YamlScreensaver2)
+  - [screensaver3](YamlScreensaver3)
   - [statusCard](YamlStatuscard)
 - [Slot types,classes and popups](YamlSlots)
   - [button](YamlSlotButton)
@@ -53,3 +54,8 @@
 - [MQTT topics and usage](MQTTTopics)
 - [Translation](Translation)
 - [Skin file](Skin)
+
+
+**Compatible HMI projects**
+ - [jobr99](https://github.com/jobr99/nspanel-lovelace-ui)
+ - [ticaki](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui)

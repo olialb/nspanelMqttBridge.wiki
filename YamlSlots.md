@@ -12,6 +12,7 @@ The following tables show the attributes which are in common for all slot types.
 | iconColor | default icon color from skin.json | O | see how to [reference icon colors](#reference-icon-colors)
 | speed | 0 | O | controlls the animation speed for the slot (used in [card type cardPower](YamlCardPower)). Values between -120 and +120 are supported.
 | options | options list from referenced openHAB item|O| Defines an options list loke in openHAB: TUNER=Radio,PHONO=Plattenspieler,AV2=vu2+ |
+| popupType | O | standard popup | If the HMI supports alternative popups for a slot type. You can switch to the alternative popup with this optional attribute. More details in the slottypes which support this feature.
 
 #### Reference icons
 Icons are encoded as unicode characters. You find all possible icon unicodes on the page [Material Icons](https://docs.nspanel.pky.eu/icon-cheatsheet.html). You can reference the icons in the yaml files over the unicode or the associated name in this page:
@@ -52,7 +53,7 @@ The slot class navigate alows the navigation between cards and card groups. It u
 
 | Slot attribute | default value | optional / Mandetory | Description |
 |--- |--- |--- |---
-| navTo | - | M | Navigation link. Can be: *cardName* of a card in same group or *groupName/cardName* to navigate to a card in another group or *groupName*/. to navigate to best matching card in a group (can be the first one or the one with panel name).
+| navTo | - | M | Navigation link. See [Navigation links](#navigation-links)
 
 Example:
 ```yaml
@@ -70,3 +71,15 @@ In *cardEntities*:
 In *cardGrid*:
 ![image](images/ExampleNavGrid.png)
 
+### Navigation links
+
+A navigation link is organized like a pathname in file system.
+
+Examles:
+
+| Navigation link | Description
+|--- |---
+| groupname/cardname | Navigate to group 'groupname' and card 'cardname'
+| ./cardname | Navigate tp card 'cardname' in current group
+| groupname/. | Navigate to first card in group with name 'groupname' or to the card with the panel name in current group, if it exists.
+| ./. or . | Navigate to first card in current group or to the card with the panel name in current group, if it exists.
