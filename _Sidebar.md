@@ -5,7 +5,7 @@
 
 # [nspanelMQTTBridge](Home)
 ## Release:
-[V0.11](https://github.com/olialb/nspanelMqttBridge/releases) /
+[V0.12](https://github.com/olialb/nspanelMqttBridge/releases) /
 [code](https://github.com/olialb/nspanelMqttBridge)
 ---
 
@@ -32,6 +32,8 @@
   - [CardPower](YamlCardPower)
   - [CardQR](YamlCardQR)
   - [CardQRWifi](YamlCardQRWifi)
+  - [CardThermo](YamlCardThermo)
+  - [CardThermo2](YamlCardThermo2)
   - [screensaver](YamlScreensaver)
   - [screensaver2](YamlScreensaver2)
   - [screensaver3](YamlScreensaver3)
@@ -39,10 +41,13 @@
 - [Slot types,classes and popups](YamlSlots)
   - [button](YamlSlotButton)
   - [input_sel](YamlSlotInputSel)
+  - [popupInSel](YamlSlotInputSel#ohitem-slot-type-popupinsel)
   - [light](YamlSlotLight)
+  - [popupLight](YamlSlotLight#ohitem-slot-type-popuplight)
   - [None (Empty Slot)](YamlSlotNone)
   - [number](YamlSlotNumber)
   - [shutter](YamlSlotShutter)
+  - [popupShutter](YamlSlotShutter#ohitem-slot-type-popupshutter)
   - [switch](YamlSlotSwitch)
   - [text](YamlSlotText)
   - [openweathermap](YamlSlotOpenweathermap)
@@ -59,3 +64,6 @@
 **Compatible HMI projects**
  - [jobr99](https://github.com/jobr99/nspanel-lovelace-ui)
  - [ticaki](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui)
+
+**Usefull Links**
+ - [Material Design Icons](https://docs.nspanel.pky.eu/icon-cheatsheet.html)

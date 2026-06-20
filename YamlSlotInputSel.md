@@ -36,3 +36,5 @@ There is popup it you click on text or icon with the complte option list:
 
 The Current state of the item is highlighted in a different color.
 
+# *ohItem* slot type *popupInSel*
+The *popupInSel* type is identical to [type *input_sel*](#ohitem-slot-type-input_sel). The only difference is, that the input select popup opens directly on a button press. You don't need to press the slot long to open the popup like with type [type *input_sel*](#ohitem-slot-type-input_sel).

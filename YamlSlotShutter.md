@@ -44,3 +44,6 @@ Example with the tilt buttons:
 
 ![image](images/ExamplePopupShutter2.png)
 
+# *ohItem* slot type *popupShutter*
+The *popupShutter* type is identical to [type *shutter*](#ohitem-slot-type-shutter). The only difference is, that the shutter popup opens directly on a button press. You don't need to press the slot long to open the popup like with [type *shutter*](#ohitem-slot-type-shutter)
+

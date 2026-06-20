@@ -59,5 +59,7 @@ Example including effect selector when *popupType* is set to 2:
 
 ![image](images/ExampleLightPopup2wheel.png)
 
+# *ohItem* slot type *popupLight*
+The *popupLight* type is identical to [type *light*](#ohitem-slot-type-light). The only difference is, that the light popup opens directly on a button press. You don't need to press the slot long to open the popup like with type [type *light*](#ohitem-slot-type-light).
 
 
