@@ -26,7 +26,7 @@ This installs the required python packages and configures a systemd service whic
 # Step 3:
 Configure the ini file for your personal needs:
 ```
-nano nsPanelMqttBridge.ini
+nano nspanelMqttBridge.ini
 ```
 Details of the configuration you can find in next section: [Configuration of ini file](iniFile)
 
