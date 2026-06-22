@@ -76,3 +76,22 @@ Thing topic nspanel01 "nspanel01" @ "Flur" {
 ```
 For more details about the topic structure and functionality behind see: [Exposed MQTT topics and usage](mqttTopics)
 
+
+
+# Later updates
+After you successfully installed the bridge and actived the systemd service, you can later update the bridge to the latest release by calling the update shell script:
+
+```bash
+bash ./update.sh
+```
+
+NOTE: Only your ini file content will be kept during the update. All other local changes, like in skin or language json files will be lost!! Please make a backup of these changes when you want to restore them after the update.
+
+The script
+
+ 1. stops the systemd service
+ 2. moves the ini file content to a backup file
+ 3. get the latest files from the release branch
+ 4. move the ini file content back
+ 5. start the systemd service again
+

@@ -1,7 +1,7 @@
 # Card type *screensaver2*
 A *screensaver3* is similar to [sceensaver](YamlScreensaver). *screensaver3* has bigger time and date and bigger icons but only 3 slots for waether forcasts.
 
-**Note**: This card type is only supported in [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui)
+**Note**: This card type is only supported in [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui) for EU panels.
 
 The *screensaver3* card can have up to 4 slots
 

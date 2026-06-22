@@ -25,5 +25,5 @@ Example cardGrid3 with *medium* size icons:
 ![image](images/ExampleGridCard3.jpg)
 
 
-<font color="red">Note: </font> *cardGrid3* is only supported in alternative HMI from [fork ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/tree/main)
+<font color="red">Note: </font> *cardGrid3* is only supported in alternative HMI from [fork ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/tree/main) for EU panels.
 

@@ -34,7 +34,7 @@ Same without tilt item:
 
 ![image](images/ExampleShutterPopup.jpg)
 
-In the HMI variant of the [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui) fork you can activate alternative popups by setting the attribute *popupType* to 2. The popup 2 has a nice rollershutter animation. The tilt function is limited to 3 buttons with open, half open and closed function.
+In the HMI variant of the [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui) fork you can activate alternative popups by setting the attribute *popupType* to 2 (only for EU panels!). The popup 2 has a nice rollershutter animation. The tilt function is limited to 3 buttons with open, half open and closed function.
 
 Example for popupShutter2 without tilt function:
 

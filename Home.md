@@ -24,10 +24,11 @@ You can define differnd cards to show and change the state of openHAB items. The
 ![image](images/ExampleScreensaver3Mini.png)
 ![image](images/ExamplePopupShutter2Mini.png)
 ![image](images/ExampleCardThermo2Mini.png)
+![image](images/ExamplePopupTimerSetMini.png)
 
 **Highlight features:**
 
-* Full control of [openHAB](https://www.openhab.org/) Items over the [nspanel-lovelace-ui](https://github.com/jobr99/nspanel-lovelace-ui) or [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui) in your NsPanel flashed with tasmota.
+* Full control of [openHAB](https://www.openhab.org/) Items over the [nspanel-lovelace-ui](https://github.com/jobr99/nspanel-lovelace-ui)in your NsPanel flashed with tasmota. As an alternative you can use [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui). The changes in this fork are for for EU panels only.
 * Dynamic configuration of [nspanel-lovelace-ui](https://github.com/jobr99/nspanel-lovelace-ui) pages over yaml files.
 * Support of multiple panels in different rooms with individual start pages and screensavers.
 * Control the content of your panel with [openHAB](https://www.openhab.org/) rules (switch between cards, show warnings, lock the panel in your absense, set screen and screensaver brightness,...)

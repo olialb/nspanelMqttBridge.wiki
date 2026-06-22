@@ -5,7 +5,7 @@
 
 # [nspanelMQTTBridge](Home)
 ## Release:
-[V0.12](https://github.com/olialb/nspanelMqttBridge/releases) /
+[V0.13](https://github.com/olialb/nspanelMqttBridge/releases) /
 [code](https://github.com/olialb/nspanelMqttBridge)
 ---
 
@@ -22,6 +22,7 @@
 **Installation of the Bridge**
 - [Installation](Installation)
 - [INI File](INIFIle)
+- [Updates](Installation#later-updates)
 
 **Yaml configuration**
 - [Overview](YamlOverview)
@@ -52,6 +53,7 @@
   - [text](YamlSlotText)
   - [openweathermap](YamlSlotOpenweathermap)
   - [player](YamlSlotPlayer)
+  - [popupTimer](YamlSlotPopupTimer)
 
 **Further Concepts**
 - [Navigation](Navigation)

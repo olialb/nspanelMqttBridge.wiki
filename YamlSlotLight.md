@@ -49,7 +49,7 @@ When you clik on the color palette icon a second popup opens:
 
 ![image](images/ExampleLightPopUp3.jpg)
 
-In the HMI from the [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui) fork you can activate an alternative popup by setting the slot attribute *popupType* to 2.
+In the HMI from the [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui) fork you can activate an alternative popup by setting the slot attribute *popupType* to 2 (only for EU panels!)
 
 Example with brigtness and color temperature and color when *popupType* is set to 2:
 

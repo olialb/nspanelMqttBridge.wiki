@@ -7,6 +7,9 @@ You can send a notification text to the topic [notification](MQTTTopics#notifica
 ## Notification cards
 For more persistant notifications you can define notification cards of type *popupNotify*. This cards show the content of an openHAB item as notification and can be activated and deactivated over an openHAB *Switch" item.
 
+**Note**: This card type has in [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui) 3 instead of 2 buttons.
+
+
 Card attributes of *popupNotify* card:
 
 | card attribute | default value from skin file | optional / Mandetory | Description |
@@ -28,7 +31,7 @@ Slots of *popupNotify* card:
 |--- |--- |--- |--- |--- |---
 | 1 |	Switch | switch |-| M | The switch item in openHAB to activate and deactivate this notification.
 | 2 |	Any | text   |-| M | Prefered to use a openHAB String item, which content is shown as notification text. You can add line brakes with "\r\n" in the string. As an alternative you can show any item state as text.
-| 3 | String | text | n.a. | O | This is an optional openHAB *String* item. If its defined, the name of the button (b1Text or b2Text) is send to this item when the popupNotify is left. You can react on this in a special openHAB rule.
+| 3 | String | text | n.a. | O | This is an optional openHAB *String* item. If its defined, the name of the button (b1Text, b2Text or b3Text) is send to this item when the popupNotify is left. You can react on this in a special openHAB rule.
 
 Notify card Example:
 

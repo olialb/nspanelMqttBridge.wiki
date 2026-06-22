@@ -92,7 +92,7 @@ The *type* attribute is the link to the page types in [nspanel-lovelace-ui](http
 | ---       | ---             |---          |--- |---|
 | screensaver | 6             | 6             | Screen saver card with weather content. Details in section [Card type *screensaver*](YamlScreensaver) | ![image](images/ExampleScreensaverMini.jpg)|
 | screensaver2 | 14             | 14             | Screen saver card with extended weather content and 5 additional item status. Details in section [Card type *screensaver2*](YamlScreensaver2) | ![image](images/ExampleScreensaver2Mini.jpg)|
-| popupNotify |3 | 3| Can be used to show notifications. See [Notifications](Notifications) | ![image](images/ExampleNotifyPlant.jpg)|
+| popupNotify | 3 | 3| Can be used to show notifications. See [Notifications](Notifications) | ![image](images/ExampleNotifyPlant.jpg)|
 
 ### List of the supported card types with left/right navigation icons:
 
@@ -126,11 +126,12 @@ You can change the standard left/right navigation icons, the color and the navig
 
 | Card type | max. number of slots in EU NSPanel | max. number of slots in US NSPanel |Description | Example |
 | ---       | ---             |---          |--- |---|
-| screensaver3 | 4             | 4             | Screen saver with bigger time and icons but with only 3 weatherforcasts. Details in section [Card type *screensaver3*](YamlScreensaver3) | ![image](images/ExampleScreensaver3Mini.png)|
+| screensaver3 | 4             | not supported             | Screen saver with bigger time and icons but with only 3 weatherforcasts. Details in section [Card type *screensaver3*](YamlScreensaver3) | ![image](images/ExampleScreensaver3Mini.png)|
 
 ## Additional supported card types with navigation in HMI from [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui)
 
 | Card type | max. number of slots in EU NSPanel | max. number of slots in US NSPanel |Description | Example |
 | ---       | ---             |---          |--- |---|
-| cardGrid3 | 4             | 4             | Card with 4 slots as a 2x2 icon grid. Details in section [Card type *cardGrid3*](YamlCardGridEntities). | ![image](images/ExampleGridCard3Mini.jpg)
+| cardGrid3 | 4             | not supported             | Card with 4 slots as a 2x2 icon grid. Details in section [Card type *cardGrid3*](YamlCardGridEntities). | ![image](images/ExampleGridCard3Mini.jpg)
+| cardThermo2 | 13             | not supported             | Alternative to *cardThermo*, but with more details and only one target temperature. See [Card type *cardThermo2*](YamlCardGridCardThermo2). | ![image](images/ExampleCardThermo2Mini.png)
 

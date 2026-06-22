@@ -1,7 +1,7 @@
 # Card type *cardThermo2*
 The card type *cardThermo* can be used as a second alternative to control a thermostat at home
 
-**Note**: This card type is only supported in [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui)
+**Note**: This card type is only supported in [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui) for EU panels.
 
 You need/can define the following card attributes and slots with references to items in openHAB:
 
