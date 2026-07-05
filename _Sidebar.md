@@ -5,7 +5,7 @@
 
 # [nspanelMQTTBridge](Home)
 ## Release:
-[V0.13](https://github.com/olialb/nspanelMqttBridge/releases) /
+[V0.14](https://github.com/olialb/nspanelMqttBridge/releases) /
 [code](https://github.com/olialb/nspanelMqttBridge)
 ---
 
@@ -35,6 +35,7 @@
   - [CardQRWifi](YamlCardQRWifi)
   - [CardThermo](YamlCardThermo)
   - [CardThermo2](YamlCardThermo2)
+  - [CardDepartures](YamlCardDepartures)
   - [screensaver](YamlScreensaver)
   - [screensaver2](YamlScreensaver2)
   - [screensaver3](YamlScreensaver3)

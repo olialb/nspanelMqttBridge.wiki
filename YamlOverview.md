@@ -134,4 +134,5 @@ You can change the standard left/right navigation icons, the color and the navig
 | ---       | ---             |---          |--- |---|
 | cardGrid3 | 4             | not supported             | Card with 4 slots as a 2x2 icon grid. Details in section [Card type *cardGrid3*](YamlCardGridEntities). | ![image](images/ExampleGridCard3Mini.jpg)
 | cardThermo2 | 13             | not supported             | Alternative to *cardThermo*, but with more details and only one target temperature. See [Card type *cardThermo2*](YamlCardGridCardThermo2). | ![image](images/ExampleCardThermo2Mini.png)
+| cardDepartures | 0             | not supported             | Shows the departure schedule of an plulic transport station in Germany. See [Card type *cardDepartures*](YamlCardDepartures). | ![image](images/ExampleCardDepartures2Mini.png)
 

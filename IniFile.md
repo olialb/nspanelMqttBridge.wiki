@@ -45,10 +45,20 @@ Section to configure the connection to openHAB
 * "timeout=" Timeout for REST API calls. You can keep it untouched
 
 ## Section **[panels]**
-This is the key section to configure the NSPanels at your home. Each line represent one panel. With the key before the '=' you configure the name of your panel in the [nspanelMqttBridge](https://github.com/olialb/nspanelMqttBridge) and the string after the '=' represents the topic in of the panel which you configured in [tasmota](https://tasmota.github.io/docs/). In the examlpe configuration the panal is located in the room *Flur* and called like this room in the bridge. To this names you assign the each root MQTT topic of the panels:
+This is the key section to configure the NSPanels at your home. Each line represent one panel. With the key before the '=' you configure the name of your panel in the [nspanelMqttBridge](https://github.com/olialb/nspanelMqttBridge) and the string after the '=' represents the topic in of the panel which you configured in [tasmota](https://tasmota.github.io/docs/).
 
-* Format: *PanelName=RootTopic*
-* Example: *Flur=tasmota/NsPanel01*
+After the '=' you assign the root MQTT topic of the panels.
+
+Optional you can configure the hmi version which is installed on the panel with a comma after the topic name:
+* *hmi1*: is default an stands for the hmi from [joBr99](https://github.com/joBr99/nspanel-lovelace-ui/tree/main/HMI)
+* *hmi2*: stands for hmi from [ticaki](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/tree/main/HMI)
+
+In bridge adapts the compatibility to the him version automatically based on the version topic send by the panel but because this message is not send always its recommended to configure the hmi version in the ini file.
+
+In the examlpe configuration the panal is located in the room *Flur* and called like this room in the bridge. It uses the hmi from [joBr99](https://github.com/joBr99/nspanel-lovelace-ui/tree/main/HMI) and the root topic is *tasmota/NsPanel01*
+
+* Format: *PanelName=RootTopic{,hmiX}*
+* Example: *Flur=tasmota/NsPanel01,hmi1*
 
 ## Section **[configPath]**
 This section defines the location of the card yaml files. This files define all the content in the panel.

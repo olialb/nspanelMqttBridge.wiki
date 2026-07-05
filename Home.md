@@ -25,6 +25,7 @@ You can define differnd cards to show and change the state of openHAB items. The
 ![image](images/ExamplePopupShutter2Mini.png)
 ![image](images/ExampleCardThermo2Mini.png)
 ![image](images/ExamplePopupTimerSetMini.png)
+![image](images/ExampleCardDepartures2Mini.png)
 
 **Highlight features:**
 
@@ -32,6 +33,7 @@ You can define differnd cards to show and change the state of openHAB items. The
 * Dynamic configuration of [nspanel-lovelace-ui](https://github.com/jobr99/nspanel-lovelace-ui) pages over yaml files.
 * Support of multiple panels in different rooms with individual start pages and screensavers.
 * Control the content of your panel with [openHAB](https://www.openhab.org/) rules (switch between cards, show warnings, lock the panel in your absense, set screen and screensaver brightness,...)
+* Show puplic transport departures for all stations in germany based on [opendata-oepnv.de](https://www.opendata-oepnv.de/ht/de/willkommen) with the special card type: *cardDepartures*
 
 **Bonus features:**
 * Translation of the UI elements in your prefered language with the translate.json file (see section [Translation](translation)).
