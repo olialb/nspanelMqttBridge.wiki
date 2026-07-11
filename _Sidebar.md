@@ -5,7 +5,7 @@
 
 # [nspanelMQTTBridge](Home)
 ## Release:
-[V0.14](https://github.com/olialb/nspanelMqttBridge/releases) /
+[V0.15](https://github.com/olialb/nspanelMqttBridge/releases) /
 [code](https://github.com/olialb/nspanelMqttBridge)
 ---
 
@@ -16,7 +16,9 @@
 **NSPanel Preparation**
 - [Preparation](Preparation)
 - [Prepare NSPanel (extern)](https://docs.nspanel.pky.eu/prepare_nspanel)
-- [Flashing NSPanel (extern german)](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki/NSPanel-flashen)
+- [Flashing Tasmota to NSPanel (extern german)](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki/NSPanel-flashen)
+- [Configuring NSPanel and flash HMI jobr99 (extern)](https://docs.nspanel.pky.eu/prepare_nspanel/)
+- [Flash latest HMI versions of ticaki (extern german)](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker---Basisinstallation#5-tft-firmware-flashen)
 - [NSPanel Emulator (external german)](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki/NSPanel-Nextion-Editor)
 
 **Installation of the Bridge**
@@ -36,6 +38,7 @@
   - [CardThermo](YamlCardThermo)
   - [CardThermo2](YamlCardThermo2)
   - [CardDepartures](YamlCardDepartures)
+  - [CardDepartures2](YamlCardDepartures)
   - [screensaver](YamlScreensaver)
   - [screensaver2](YamlScreensaver2)
   - [screensaver3](YamlScreensaver3)

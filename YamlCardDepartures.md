@@ -1,9 +1,9 @@
-# Card type *cardDepartures*
-A *cardDepartues* can show a departure schedule of a puplic transport station in germany. Its based on [opendata-oepnv.de](https://www.opendata-oepnv.de/ht/de/willkommen). The schedule is updated every minute.
+# Card type *cardDepartures* and 'cardDepartures2*
+A *cardDepartues* and *carddepartures2* can show a departure schedule of a puplic transport station in germany. The schedule is retreived from the website [opendata-oepnv.de](https://www.opendata-oepnv.de/ht/de/willkommen) and updated every minute.
 
-**Note**: This card type is only supported in [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui) for EU panels, because its based on the cardSchedule in this HMI which is able to show up to 6 entries.
+**Note**: *cardDepartures* type with 6 entries is only supported in [ticaki/ioBroker.nspanel-lovelace-ui](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui) for EU panels, because its based on the cardSchedule only availbale in this HMI.
 
-The *cardDepartures* has the following card attributes
+The *cardDepartures* and cardDepartures2 have the following card attributes
 
 | card attribute | default value from skin file | optional / Mandetory | Description |
 |--- |--- |--- |---
@@ -28,3 +28,12 @@ Example yaml:
 ![image](images/ExampleCardDepartures2.png)
 
 
+Example yaml:
+```yaml
+- name: MyDepartures2
+    title: HH Finkenwerder
+    type: cardDepartures2
+    station: Hamburg,Finkenwerder
+```
+
+![image](images/ExampleCardDepartures2Entities.png)
