@@ -26,6 +26,7 @@ You can define differnd cards to show and change the state of openHAB items. The
 ![image](images/ExampleCardThermo2Mini.png)
 ![image](images/ExamplePopupTimerSetMini.png)
 ![image](images/ExampleCardDepartures2Mini.png)
+![image](images/ExampleCardSupervision2Mini.png)
 
 **Highlight features:**
 

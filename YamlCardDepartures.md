@@ -17,7 +17,8 @@ The *cardDepartures* and cardDepartures2 have the following card attributes
 
 Example yaml:
 ```yaml
-- name: MyDepartures
+cards:
+  - name: MyDepartures
     title: Wuppertal, Kluse
     type: cardDepartures
     station: Wuppertal,Kluse
@@ -30,7 +31,8 @@ Example yaml:
 
 Example yaml:
 ```yaml
-- name: MyDepartures2
+cards:
+  - name: MyDepartures2
     title: HH Finkenwerder
     type: cardDepartures2
     station: Hamburg,Finkenwerder

@@ -44,7 +44,7 @@ python nspanel_mqtt_bridge.py
 ```
 Check the logs carefully and fix all issues in your personal configuration before you go to step 6.
 
-### Step 6:
+# Step 6:
 Enabele the systemd service which was prepared in the setup script:
 ```bash
 sudo systemctl enable nsPanelMqttBridge
@@ -63,15 +63,16 @@ If you want to control the panel brightness and switch between cards over openHA
 Thing topic nspanel01 "nspanel01" @ "Flur" {
     Channels:
         //Standard channels
-        Type dimmer  : brightness       "display brightness"     [ stateTopic="nspanel-bridge/flur/brightness", commandTopic="nspanel-bridge/flur/brightness/set"]
-        Type dimmer  : brightness_saver "Screensaver brightness" [ stateTopic="nspanel-bridge/flur/brightness_saver", commandTopic="nspanel-bridge/flur/brightness_saver/set"]
-        Type number  : timeout          "Screensaver timeout"    [ stateTopic="nspanel-bridge/flur/timeout", commandTopic="nspanel-bridge/flur/timeout/set" ]
-        Type string  : current_card     "Currend card"           [ stateTopic="nspanel-bridge/flur/card", commandTopic="nspanel-bridge/flur/card/set" ]
-        Type switch  : status_left       "Status left"             [ stateTopic="nspanel-bridge/flur/status_left", commandTopic="nspanel-bridge/flur/status_left/set" ]
-        Type switch  : status_right      "Satus right"            [ stateTopic="nspanel-bridge/flur/status_right", commandTopic="nspanel-bridge/flur/status_right/set" ]
-        Type string  : notification     "Notification"           [ stateTopic="nspanel-bridge/flur/notfication", commandTopic="nspanel-bridge/flur/notfication/set" ]
-        Type string  : version_hmi      "Version HMI"            [ stateTopic="nspanel-bridge/flur/version_hmi", transformationPattern="JSONPATH:$.hmi" ]
-        Type string  : version_panel    "Version Panel"          [ stateTopic="nspanel-bridge/flur/version_panel", transformationPattern="JSONPATH:$.panel" ]
+        Type dimmer  : brightness       "display brightness"     [stateTopic="nspanel-bridge/flur/brightness", commandTopic="nspanel-bridge/flur/brightness/set"]
+        Type dimmer  : brightness_saver "Screensaver brightness" [stateTopic="nspanel-bridge/flur/brightness_saver", commandTopic="nspanel-bridge/flur/brightness_saver/set"]
+        Type number  : timeout          "Screensaver timeout"    [stateTopic="nspanel-bridge/flur/timeout", commandTopic="nspanel-bridge/flur/timeout/set"]
+        Type string  : current_card     "Currend card"           [stateTopic="nspanel-bridge/flur/card", commandTopic="nspanel-bridge/flur/card/set"]
+        Type string  : status_card     "Status card"             [stateTopic="nspanel-bridge/flur/status_card", commandTopic="nspanel-bridge/flur/status_card/set"]
+        Type switch  : status_left       "Status left"           [stateTopic="nspanel-bridge/flur/status_left", commandTopic="nspanel-bridge/flur/status_left/set"]
+        Type switch  : status_right      "Satus right"           [stateTopic="nspanel-bridge/flur/status_right", commandTopic="nspanel-bridge/flur/status_right/set"]
+        Type string  : notification     "Notification"           [stateTopic="nspanel-bridge/flur/notfication", commandTopic="nspanel-bridge/flur/notfication/set"]
+        Type string  : version_hmi      "Version HMI"            [stateTopic="nspanel-bridge/flur/version_hmi", transformationPattern="JSONPATH:$.hmi"]
+        Type string  : version_panel    "Version Panel"          [stateTopic="nspanel-bridge/flur/version_panel", transformationPattern="JSONPATH:$.panel"]
 }
 ```
 For more details about the topic structure and functionality behind see: [Exposed MQTT topics and usage](mqttTopics)

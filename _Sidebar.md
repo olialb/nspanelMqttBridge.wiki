@@ -39,6 +39,8 @@
   - [CardThermo2](YamlCardThermo2)
   - [CardDepartures](YamlCardDepartures)
   - [CardDepartures2](YamlCardDepartures)
+  - [CardSupervision](YamlCardSupervision)
+  - [CardSupervision2](YamlCardSupervision)
   - [screensaver](YamlScreensaver)
   - [screensaver2](YamlScreensaver2)
   - [screensaver3](YamlScreensaver3)
