@@ -1,6 +1,7 @@
 # Installation
 **Preconditions**:
 * Your NsPanel(s) are flashed with tasmota and lovelace ui
+* Important: Topic configuration in tasmota must be done like described [here](Preparation)
 * [openHAB](https://www.openhab.org/) is installed and running
 * You have an [MQTT Broker](https://mosquitto.org/), which is connected to openHAB and your NSPanel
 

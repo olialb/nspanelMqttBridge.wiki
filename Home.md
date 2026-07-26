@@ -39,3 +39,7 @@ You can define differnd cards to show and change the state of openHAB items. The
 **Bonus features:**
 * Translation of the UI elements in your prefered language with the translate.json file (see section [Translation](translation)).
 * Control of the overall look and feel with skin.json file (see section [Skin](skin)). For example: Used standard icons, weather to icon mapping etc.
+
+**Installation:**
+
+Please note, that the correct topic configuration in tasmota is important that the bridge is working correctly! Follow the instruction [here](Preparation). After that please do the [installation](Installation) of the bridge.
