@@ -26,11 +26,17 @@ icon: \ue1c8         #As hex value
 
 You can also define icons dependant on the openHAB item state:
 
-Examples:
+Examples with fixed state value:
 ```yaml
 icon: ON=lightbulb-on-outline,OFF=lightbulb-outline
 icon: CLOSED=window-closed,OPEN=window-open
 ```
+Example with fixed state ranges:
+```yaml
+icon: 81-100=battery,61-80=battery-80,41-60=battery-60,21-40=battery-40,11-20=battery-20,0-10=battery-10
+```
+
+**Note**: if the state of the item is not matching to any state value or range, the first icon in the list is used.
 
 #### Reference icon colors
 You can reference the icon colors in the yaml files with a [webcolor name](https://www.w3schools.com/tags/ref_colornames.asp) or with an hex value:
@@ -43,11 +49,21 @@ iconColor: #FFFFFF  #As character
 
 You can also define icon colors dependant on the openHAB item state:
 
-Examples:
+Examples with fixed state value:
 ```yaml
 iconColor: ON=yellow,OFF=grey
 iconColor: CLOSED=grey,OPEN=blue
 ```
+
+Example with state ranges:
+```yaml
+iconColor: 0-10=red,11-25=yellow,26-100=green
+```
+
+**Note**: if the state of the item is not matching to any state value or range, the first icon color in the list is used.
+
+
+
 ## Slot class *navigate*
 The slot class navigate alows the navigation between cards and card groups. It use the following additional attributes:
 

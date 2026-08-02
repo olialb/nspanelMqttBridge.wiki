@@ -32,7 +32,8 @@ This is the main configuration section.
 ## Section **[logging]**
 Configuration of the python logger which is used to log events
 
-* *level*= configuration of the logging level (DEBUG, INFO, WARNING, ERROR, CRITICAL)
+* *level*= configuration of the logging level in log files (DEBUG, INFO, WARNING, ERROR, CRITICAL)
+* *consoleLevel*= optional configuration of the logging level in the console (DEBUG, INFO, WARNING, ERROR, CRITICAL). Default is WARNING
 * *path=*" path to the log files
 * *file=*" filename of the logger. If empty, logging in file is dispabled
 

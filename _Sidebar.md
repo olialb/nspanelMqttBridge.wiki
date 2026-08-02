@@ -5,7 +5,7 @@
 
 # [nspanelMQTTBridge](Home)
 ## Release:
-[V0.17](https://github.com/olialb/nspanelMqttBridge/releases) /
+[V0.18](https://github.com/olialb/nspanelMqttBridge/releases) /
 [code](https://github.com/olialb/nspanelMqttBridge)
 ---
 

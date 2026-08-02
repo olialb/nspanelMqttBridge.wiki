@@ -10,6 +10,7 @@ The *screensaver2* card can have up to 6 slots
 | 5-10 | openwathermap |empty| O | 6 weather forcasts with time stamp
 | 11-15 | all status item types |empty| O | 5 slots with different openhab item status. Note: There is an issue in the current HMI implementation of lovlace UI. The button event is send twice when you click on one of this items. That means the state of the item in openHAB is toggled twice (for example OFF -> ON -> OFF)!
 
+**Note**: It is also possible to use different slot types in the weather forcast slots. This can be usefull to show a state of a sensor instead of a weather forecast
 
 ![image](images/ExampleScreensaver2.jpg)
 

@@ -7,9 +7,10 @@ The *screensaver3* card can have up to 4 slots
 
 | Slot number | slot type| default value | optional / Mandetory | Description |
 |--- |--- |--- |--- |---
-| 1 | openwathermap | empty | O | Current weather iormation. This slot is ignored!
+| 1 | openwathermap | empty | O | Current weather iormation. This slot is ignored in this slot type!
 | 2-4 | openwathermap |empty| O | 3 weather forcasts
 
+**Note**: It is also possible to use different slot types in the slots. This can be usefull to show a state of an sensor instead of an weather forecast
 
 ![image](images/ExampleScreensaver3.png)
 

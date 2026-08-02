@@ -37,6 +37,7 @@ The *screensaver* card can have up to 6 slots
 | 5 | openwathermap |empty | O | 4th weather forcast. Not visible if slot 6 is defined
 | 6 | openwathermap |empty | O | Alternative slot for wather forcasts
 
+**Note**: It is also possible to use different slot types in the slots. This can be usefull to show a state of a sensor instead of a weather forecast
 
 Example definition of a screensaver with *openweathermap* forecast:
 ```yaml
