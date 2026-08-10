@@ -36,6 +36,8 @@ Configuration of the python logger which is used to log events
 * *consoleLevel*= optional configuration of the logging level in the console (DEBUG, INFO, WARNING, ERROR, CRITICAL). Default is WARNING
 * *path=*" path to the log files
 * *file=*" filename of the logger. If empty, logging in file is dispabled
+* *rotate=* Optional setting after which period the log files should rotate (default=midnight). Details see here: [TimedRotatingFileHandler](https://docs.python.org/3/library/logging.handlers.html#timedrotatingfilehandler)
+* *backup=* Optional number of how many files the [TimedRotatingFileHandler](https://docs.python.org/3/library/logging.handlers.html#timedrotatingfilehandler) should keep as backup (default=5).
 
 ## Section **[oh]**
 Section to configure the connection to openHAB

@@ -4,10 +4,7 @@
 <img src="images/SOnOffLogo.png" width="200">
 
 # [nspanelMQTTBridge](Home)
-## Release:
-[V0.18](https://github.com/olialb/nspanelMqttBridge/releases) /
-[code](https://github.com/olialb/nspanelMqttBridge)
----
+## Release: [V0.19](https://github.com/olialb/nspanelMqttBridge/releases)
 
 **Introduction**
 - [Overview](home)
