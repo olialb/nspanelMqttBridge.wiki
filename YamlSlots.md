@@ -8,6 +8,9 @@ The following tables show the attributes which are in common for all slot types.
 | type |-|M| The slot type itself. All type names and additonal specific attributes are listed in the next section |
 | item | - | M | openHAB item name shown in the slot |
 | text | openHAB item label | O | Text label shown for the item. If its not defined, the label of the openHAB item is used instead. For card type *CardGrid* it can be useful to show the item state instead of a text or item label. If you want this, set *text* attribute to *=itemState* |
+| showText | true | O | Set to `false` if you want to disables the text in the slot |
+| showState | true | O | Set to `false` if you want to disables the state in the slot |
+| stateText | - | O |To show a readable state instead of the default values from openHAB, set `stateText`. For example `OFF=Leer,ON=Voll` |
 | icon | default icon from skin.json | O | see how to [reference icons](#reference-icons)|
 | iconColor | default icon color from skin.json | O | see how to [reference icon colors](#reference-icon-colors)
 | speed | 0 | O | controlls the animation speed for the slot (used in [card type cardPower](YamlCardPower)). Values between -120 and +120 are supported.
@@ -62,7 +65,10 @@ iconColor: 0-10=red,11-25=yellow,26-100=green
 
 **Note**: if the state of the item is not matching to any state value or range, the first icon color in the list is used.
 
+#### Control Text and State visability
+For an icon-only openHAB item slot, set `showText: false` and `showState: false` in the slot definition. The icon and its state-based `iconColor` remain active. To show a readable state instead of the default value from openHAB, set `stateText`, for example `OFF=Leer,ON=Voll`; `showState` must remain `true`.
 
+Both visibility options default to `true`. That means you only need to define this attributes if you want to disable the state or the text in the slot.
 
 ## Slot class *navigate*
 The slot class navigate alows the navigation between cards and card groups. It use the following additional attributes:
